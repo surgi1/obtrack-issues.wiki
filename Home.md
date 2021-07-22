@@ -1,6 +1,6 @@
-# Welcome to the FITPAD.io wiki!
+# Welcome to the Obsession Tracker wiki!
 
-* Main site: https://www.fitpad.io/
+* Main site: https://obtrack.app/
 * The app: https://activ-app.herokuapp.com/
 
 ## Since you've made it this far, you might enjoy some technical details
@@ -12,4 +12,4 @@
 * All the activity icons were purchased from https://www.iconfinder.com/ or hand-made
 
 ## @TODO
-* A simple tutorial on how to create your own workout type. Stay tuned.
+* A simple tutorial on how to create your own obsession type. Stay tuned.
